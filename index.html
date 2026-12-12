@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shady Gamal Hashim — Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Space+Mono:wght@400;700&family=Bebas+Neue&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0d0b0a}
+.dcp{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;color:#f1e8d6;overflow-x:clip}
+.dcp *{box-sizing:border-box}
+.dcp a{color:inherit}
+.dcp h1,.dcp h2,.dcp h3,.dcp p,.dcp figure,.dcp ul{margin:0;padding:0}
+.dcp a:focus-visible,.dcp button:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.lt a:focus-visible,.lt button:focus-visible{outline-color:#0d0b0a}
+.d{font-family:'Lalezar','IBM Plex Sans Arabic',sans-serif;font-weight:400;line-height:1.2}
+.m{font-family:'Space Mono','IBM Plex Sans Arabic',monospace;font-size:12px;font-weight:700}
+.dcp section{scroll-margin-top:56px}
+.w{width:min(1240px,100%);margin-inline:auto;padding-inline:clamp(20px,5vw,64px)}
+.cy{height:1.2em;overflow:hidden}
+.cy>span{display:block;animation:cyc 10s cubic-bezier(.77,0,.18,1) infinite}
+.cy b{display:block;height:1.2em;font-weight:400;line-height:1.2}
+.mq{display:flex;width:max-content;animation:mq 45s linear infinite reverse}
+.mqh{display:flex;gap:36px;padding-inline-end:36px;font-family:'Lalezar',sans-serif;font-size:clamp(38px,5vw,64px);line-height:1.5;white-space:nowrap}
+.mqh i{font-style:normal;color:#ff4b3e;font-size:.45em;align-self:center}
+.mqh>span:nth-of-type(even){color:#f2b632}
+.cs a{display:flex;align-items:center;gap:14px;padding:14px 8px;border-bottom:1px solid rgba(26,20,16,.2);text-decoration:none;transition:background .2s,padding .2s}
+.cs a:hover,.cs a:focus-visible{background:#ffd23f;padding-inline-start:18px}
+.rec{animation:blink 1.2s steps(1) infinite}
+.pf{height:12px;margin:10px 0;background:repeating-linear-gradient(90deg,#f1e8d6 0 16px,transparent 16px 36px);opacity:.8}
+.stg{--dim:.16;position:relative}
+.dim{position:absolute;inset:0;pointer-events:none;z-index:5;background:radial-gradient(circle 280px at var(--mx,50%) var(--my,28%),rgba(8,2,4,0) 0%,rgba(8,2,4,var(--dim)) 100%)}
+.pc{background:#f6efe0;color:#1a1410;padding:12px 12px 18px;box-shadow:0 18px 36px rgba(0,0,0,.55)}
+.pc:nth-child(odd){transform:rotate(-1.8deg)}
+.pc:nth-child(even){transform:rotate(1.6deg)}
+.fl{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;perspective:1000px;text-align:start}
+.fi{position:absolute;inset:0;transition:transform .6s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.fl:hover .fi,.fl:focus-visible .fi{transform:rotateY(180deg)}
+.ff,.fb{position:absolute;inset:0;display:block;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:3px solid #0d0b0a}
+.fb{transform:rotateY(180deg)}
+.cr{height:460px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.cr>div{animation:roll 22s linear infinite}
+.ct{display:flex;align-items:center;gap:14px;padding:18px 22px;border:2px solid #f1e8d6;text-decoration:none;font-size:20px;font-weight:700;transition:background .2s,color .2s}
+.cl{transition:transform .15s,box-shadow .15s}
+.cl:hover,.cl:focus-visible{transform:translate(-3px,-3px);box-shadow:8px 8px 0 #0d0b0a!important}
+.ct:hover,.ct:focus-visible{background:#ffd23f;color:#0d0b0a;border-color:#ffd23f}
+.is-ar .en,.is-en .ar{display:none}
+.lg{display:inline-flex;align-items:center;min-height:36px;padding:2px 14px;border:1px solid #ffd23f;background:none;color:#ffd23f;font:700 13px 'Space Mono','IBM Plex Sans Arabic',monospace;cursor:pointer}
+.lg:hover{background:#ffd23f;color:#0d0b0a}
+.is-en{--sf:'Courier Prime',monospace}
+.is-en .d{font-family:'Bebas Neue','Lalezar',sans-serif;letter-spacing:.01em}
+.is-en .m{letter-spacing:.1em;text-transform:uppercase}
+.is-en .cy{font-size:clamp(84px,10.5vw,160px)!important}
+@keyframes cyc{0%,16%{transform:translateY(0)}20%,36%{transform:translateY(-20%)}40%,56%{transform:translateY(-40%)}60%,76%{transform:translateY(-60%)}80%,100%{transform:translateY(-80%)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes roll{from{transform:translateY(100%)}to{transform:translateY(-100%)}}
+@keyframes type{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes typel{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){.tw{animation:type linear both;animation-timeline:view();animation-range:entry 20% entry 85%}.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}.is-en .tw{animation-name:typel}}
+@media (min-width:900px){.pc:nth-child(even){margin-top:56px}}
+@media (prefers-reduced-motion:reduce){.dcp *{animation:none!important;transition:none!important}}
+</style>
+
+<style>html,body{margin:0}</style>
+</head>
+<body>
+
+
+<div class="dcp is-en" id="top" dir="ltr" lang="en">
+
+<!-- NAV -->
+<nav data-ak="k0" aria-label="Navigation" style="position:sticky;top:0;z-index:60;background:rgba(13,11,10,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(241,232,214,.14)">
+<div class="w" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:14px">
+<a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px">
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#f1e8d6" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="10" width="22" height="14" rx="1.5"/><path d="M2 10l3-7 6 2-3 5M11 5l6 2-3 5M17 7l5 1.5-2 3.5"/></svg>
+<span><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></span>
+</a>
+<div style="display:flex;flex-wrap:wrap;gap:6px 26px;font-size:15px;font-weight:500">
+<a href="#writer" style="text-decoration:none"><span class="ar">الكاتب</span><span class="en">Writer</span></a>
+<a href="#director" style="text-decoration:none"><span class="ar">المخرج</span><span class="en">Director</span></a>
+<a href="#actor" style="text-decoration:none"><span class="ar">الممثل</span><span class="en">Actor</span></a>
+<a href="#marketing" style="text-decoration:none"><span class="ar">الأفكار</span><span class="en">Ideas</span></a>
+<a href="#contact" style="text-decoration:none;color:#ffd23f"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+
+<button type="button" class="lg"  aria-label="التبديل إلى العربية" id="langBtn"><span class="ar">EN</span><span class="en">عربي</span></button>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<header style="position:relative;padding-top:clamp(40px,6vw,88px);background:radial-gradient(ellipse 70% 60% at 85% 20%,rgba(242,182,50,.12),transparent 70%),#0d0b0a">
+<div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,6vw,72px);align-items:center">
+
+<div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px">
+<span class="m" style="border:1px solid #f1e8d6;padding:5px 10px">SCENE 01</span>
+<span class="m" style="border:1px solid #f1e8d6;padding:5px 10px">TAKE 01</span>
+<span class="m" style="background:#ff4b3e;color:#0d0b0a;padding:6px 10px"><span class="rec">●</span> REC</span>
+</div>
+<p style="font-size:clamp(18px,2vw,24px);font-weight:500;color:#b9ad9a;margin-bottom:6px"><span class="ar">شادي جمال هاشم — كتابة وإخراج وتمثيل وأفكار</span><span class="en">Shady Gamal Hashim — writing, directing, acting &amp; ideas</span></p>
+<h1 class="d cy" data-ak="k1" aria-label="Writes. Directs. Acts. Sells." style="font-size:clamp(96px,14vw,210px);color:#f1e8d6">
+<span aria-hidden="true"><b><span class="ar">يكتب.</span><span class="en">WRITES.</span></b><b style="color:#ff4b3e"><span class="ar">يخرج.</span><span class="en">DIRECTS.</span></b><b style="color:#f2b632"><span class="ar">يمثّل.</span><span class="en">ACTS.</span></b><b style="color:#ffd23f"><span class="ar">يسوّق.</span><span class="en">SELLS.</span></b><b><span class="ar">يكتب.</span><span class="en">WRITES.</span></b></span>
+</h1>
+<p style="margin-top:28px;max-width:30em;font-size:clamp(18px,1.7vw,22px);line-height:1.8;color:#d8cdb9"><span class="ar">أربع وظايف في طاقم واحد. بيكتب الحكاية، بيخرجها، بيمثّلها… وبيجيب فكرة الإعلان اللي تبيعها.</span><span class="en">Four jobs, one crew. He writes the story, directs it, acts it… and comes up with the ad idea that sells it.</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px">
+<a href="#writer" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 26px;background:#f1e8d6;color:#0d0b0a;font-weight:700;font-size:17px;text-decoration:none"><span class="ar">ابدأ من أول المشهد ↓</span><span class="en">Start from scene one ↓</span></a>
+<a href="#contact" style="display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;border:2px solid #f1e8d6;font-weight:700;font-size:17px;text-decoration:none"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+</div>
+</div>
+
+<aside data-ak="k2" aria-label="Call sheet" style="position:relative;background:#f1e8d6;color:#1a1410;padding:26px 28px 30px;transform:rotate(-1.6deg);box-shadow:0 34px 70px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.25)">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:3px solid #1a1410;padding-bottom:10px">
+<span class="d" style="font-size:36px"><span class="ar">ورقة التصوير</span><span class="en">Call sheet</span></span>
+<span class="m" style="font-size:11px">CALL SHEET · DAY 1/1</span>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(26,20,16,.25)">
+<div><div class="m" style="font-size:11px;color:#5b5143"><span class="ar">الإنتاج · PRODUCTION</span><span class="en">PRODUCTION</span></div><div style="font-weight:700;font-size:19px;margin-top:4px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div></div>
+<div><div class="m" style="font-size:11px;color:#5b5143"><span class="ar">الموقع · LOCATION</span><span class="en">LOCATION</span></div><div style="font-weight:700;font-size:19px;margin-top:4px"><span class="ar">دماغه</span><span class="en">His head</span></div></div>
+</div>
+<div class="cs">
+<a href="#writer"><span class="m" style="width:26px;color:#5b5143">01</span><span style="flex:1;font-size:20px;font-weight:700"><span class="ar">الكاتب</span><span class="en">Writer</span></span><span style="font-size:18px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></span><span aria-hidden="true"><span class="ar">←</span><span class="en">→</span></span></a>
+<a href="#director"><span class="m" style="width:26px;color:#5b5143">02</span><span style="flex:1;font-size:20px;font-weight:700"><span class="ar">المخرج</span><span class="en">Director</span></span><span style="font-size:18px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></span><span aria-hidden="true"><span class="ar">←</span><span class="en">→</span></span></a>
+<a href="#actor"><span class="m" style="width:26px;color:#5b5143">03</span><span style="flex:1;font-size:20px;font-weight:700"><span class="ar">الممثل</span><span class="en">Actor</span></span><span style="font-size:18px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></span><span aria-hidden="true"><span class="ar">←</span><span class="en">→</span></span></a>
+<a href="#marketing"><span class="m" style="width:26px;color:#5b5143">04</span><span style="flex:1;font-size:20px;font-weight:700"><span class="ar">صاحب الفكرة</span><span class="en">Idea man</span></span><span style="font-size:18px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></span><span aria-hidden="true"><span class="ar">←</span><span class="en">→</span></span></a>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px">
+<div style="display:flex;align-items:baseline;gap:14px"><span class="m" style="font-size:11px">CREW SIZE<br><span class="ar">حجم الطاقم</span><span class="en">Headcount</span></span><span class="d" style="font-size:72px;line-height:1"><span class="ar">١</span><span class="en">1</span></span></div>
+<div class="d" style="border:4px solid #d92b25;color:#d92b25;padding:2px 16px;font-size:28px;transform:rotate(-9deg);mix-blend-mode:multiply"><span class="ar">الطاقم كله: واحد</span><span class="en">The whole crew: one</span></div>
+</div>
+</aside>
+
+</div>
+
+<div dir="ltr" aria-hidden="true" style="overflow:hidden;border-block:2px solid #f1e8d6;margin-top:clamp(48px,7vw,88px)">
+<div class="mq">
+<div class="mqh"><span><span class="ar">يكتب</span><span class="en">Writes</span></span><i>●</i><span><span class="ar">يخرج</span><span class="en">Directs</span></span><i>●</i><span><span class="ar">يمثّل</span><span class="en">Acts</span></span><i>●</i><span><span class="ar">يسوّق</span><span class="en">Sells</span></span><i>●</i><span><span class="ar">يكتب</span><span class="en">Writes</span></span><i>●</i><span><span class="ar">يخرج</span><span class="en">Directs</span></span><i>●</i><span><span class="ar">يمثّل</span><span class="en">Acts</span></span><i>●</i><span><span class="ar">يسوّق</span><span class="en">Sells</span></span><i>●</i></div>
+<div class="mqh"><span><span class="ar">يكتب</span><span class="en">Writes</span></span><i>●</i><span><span class="ar">يخرج</span><span class="en">Directs</span></span><i>●</i><span><span class="ar">يمثّل</span><span class="en">Acts</span></span><i>●</i><span><span class="ar">يسوّق</span><span class="en">Sells</span></span><i>●</i><span><span class="ar">يكتب</span><span class="en">Writes</span></span><i>●</i><span><span class="ar">يخرج</span><span class="en">Directs</span></span><i>●</i><span><span class="ar">يمثّل</span><span class="en">Acts</span></span><i>●</i><span><span class="ar">يسوّق</span><span class="en">Sells</span></span><i>●</i></div>
+</div>
+</div>
+</header>
+
+<!-- 01 WRITER -->
+<section id="writer" class="lt" style="background:#efe4cd;color:#1a1410;padding-block:clamp(72px,9vw,128px)">
+<div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,80px);align-items:start">
+
+<div>
+<p class="m rv" style="color:#7a1f1a"><span dir="ltr">01 / WRITER</span><span class="ar"> — الكاتب</span></p>
+<h2 class="d rv" style="font-size:clamp(64px,9.5vw,140px);margin-top:10px"><span class="ar">يكتب </span><span class="en">Writes </span><span style="color:#b3261e"><span class="ar">الحكاية.</span><span class="en">the story.</span></span></h2>
+<p class="rv" style="margin-top:22px;max-width:28em;font-size:clamp(18px,1.7vw,21px);line-height:1.9;color:#3b3226"><span class="ar">بيألّف مسلسلات، وبيكتب حلقات جوّا مسلسلات. بيبدأ بجملة على ورقة، ويكمّل لحد ما الشخصيات تبدأ تتكلم لوحدها.</span><span class="en">He creates series and writes episodes inside series. He starts with one line on a page and keeps going until the characters start talking on their own.</span></p>
+
+<ul style="list-style:none;margin-top:36px;border-top:3px solid #1a1410" data-ak="k3" aria-label="Writing credits">
+<li style="display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid rgba(26,20,16,.2)"><span class="d" style="font-size:28px"><span class="ar">محارب</span><span class="en">Mohareb</span></span><span style="flex:1;border-bottom:2px dotted rgba(26,20,16,.4);transform:translateY(-4px)"></span><span style="font-size:15px;color:#3b3226"><span class="ar">مسلسل · 2024</span><span class="en">Series · 2024</span></span></li>
+<li style="display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid rgba(26,20,16,.2)"><span class="d" style="font-size:28px"><span class="ar">الأميرة</span><span class="en">El Amira</span></span><span style="flex:1;border-bottom:2px dotted rgba(26,20,16,.4);transform:translateY(-4px)"></span><span style="font-size:15px;color:#3b3226"><span class="ar">مسلسل · 2025</span><span class="en">Series · 2025</span></span></li>
+<li style="display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid rgba(26,20,16,.2)"><span class="d" style="font-size:28px"><span class="ar">الست موناليزا</span><span class="en">El Set Monalisa</span></span><span style="flex:1;border-bottom:2px dotted rgba(26,20,16,.4);transform:translateY(-4px)"></span><span style="font-size:15px;color:#3b3226"><span class="ar">مسلسل · 2026</span><span class="en">Series · 2026</span></span></li>
+<li style="display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid rgba(26,20,16,.2)"><span class="d" style="font-size:28px"><span class="ar">حرب باردة</span><span class="en">Harb Barda</span></span><span style="flex:1;border-bottom:2px dotted rgba(26,20,16,.4);transform:translateY(-4px)"></span><span style="font-size:15px;color:#3b3226"><span class="ar">مسلسل · 2027</span><span class="en">Series · 2027</span></span></li>
+</ul>
+</div>
+
+<figure data-ak="k4" aria-label="Screenplay page" style="position:relative;background:#fffdf6;color:#1a1410;padding:clamp(24px,4vw,48px);transform:rotate(1.4deg);box-shadow:0 30px 60px rgba(70,45,10,.28),0 2px 0 rgba(0,0,0,.06)">
+<div class="m" style="display:flex;justify-content:space-between;color:#5b5143;border-bottom:1px dashed rgba(26,20,16,.3);padding-bottom:10px;margin-bottom:24px"><span><span class="ar">صفحة ١</span><span class="en">Page 1</span></span><span>SCENE 01</span></div>
+<p class="tw m" style="font-size:14px;line-height:1.7"><span class="ar">١. داخلي — غرفة المرايا — ليل</span><span class="en">1. INT. MIRROR ROOM — NIGHT</span></p>
+<p class="tw" style="font-family:var(--sf,Amiri,serif);font-style:italic;font-size:19px;line-height:1.7;color:#5b5143;margin-top:12px"><span class="ar">راجل واقف قدّام مراية، حاطط ورقة على الترابيزة، وبيبص لكاميرا مش موجودة.</span><span class="en">A man stands in front of a mirror, drops a page on the table, and stares into a camera that isn't there.</span></p>
+<div class="tw" style="margin-top:20px;text-align:center"><div style="font-weight:700;font-size:15px"><span class="ar">الكاتب</span><span class="en">Writer</span></div><div style="font-family:var(--sf,Amiri,serif);font-size:22px;line-height:1.6;width:78%;margin:2px auto 0"><span class="ar">مشهد جديد… ومحتاج بطل.</span><span class="en">New scene… and it needs a lead.</span></div></div>
+<div class="tw" style="margin-top:16px;text-align:center"><div style="font-weight:700;font-size:15px"><span class="ar">الممثل</span><span class="en">Actor</span></div><div style="font-family:var(--sf,Amiri,serif);font-size:22px;line-height:1.6;width:78%;margin:2px auto 0"><span class="ar">أنا جاهز.</span><span class="en">I'm ready.</span></div></div>
+<div class="tw" style="margin-top:16px;text-align:center"><div style="font-weight:700;font-size:15px"><span class="ar">المخرج</span><span class="en">Director</span></div><div style="font-family:var(--sf,Amiri,serif);font-size:22px;line-height:1.6;width:78%;margin:2px auto 0"><span class="ar">كات! إنت لسه ماكتبتش جملتك.</span><span class="en">Cut! You haven't written your line yet.</span></div></div>
+<div class="tw" style="margin-top:16px;text-align:center"><div style="font-weight:700;font-size:15px"><span class="ar">صاحب الفكرة</span><span class="en">Idea man</span></div><div style="font-family:var(--sf,Amiri,serif);font-size:22px;line-height:1.6;width:78%;margin:2px auto 0"><span class="ar">ولا هتكتبها… هتبيعها.</span><span class="en">You won't write it… you'll sell it.</span></div></div>
+<p class="tw" style="font-family:var(--sf,Amiri,serif);font-style:italic;font-size:19px;line-height:1.7;color:#5b5143;margin-top:18px"><span class="ar">صمت. المراية بتضحك.</span><span class="en">Silence. The mirror laughs.</span></p>
+<p class="tw m" style="font-size:13px;text-align:end;margin-top:22px"><span class="ar">قطع إلى: </span><span class="en">CUT TO: </span><span class="rec" style="display:inline-block;width:9px;height:17px;background:#1a1410;vertical-align:-3px"></span></p>
+</figure>
+
+</div>
+</section>
+
+<!-- 02 DIRECTOR -->
+<section id="director" style="background:#0a0a0a;padding-block:clamp(72px,9vw,128px)">
+<div class="w">
+<p class="m rv" style="color:#ff4b3e"><span dir="ltr">02 / DIRECTOR</span><span class="ar"> — المخرج</span></p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:end;margin-top:10px">
+<h2 class="d rv" style="font-size:clamp(64px,9.5vw,140px)"><span class="ar">يخرج </span><span class="en">Directs </span><span style="color:#ff4b3e"><span class="ar">الحكاية.</span><span class="en">the story.</span></span></h2>
+<p class="rv" style="max-width:28em;font-size:clamp(18px,1.7vw,21px);line-height:1.9;color:#d8cdb9"><span class="ar">بعد ما الحكاية تتكتب، بيشوفها بعين الكاميرا: الزاوية، الإيقاع، واللقطة اللي تفضل في الدماغ بعد ما الشاشة تطفي.</span><span class="en">Once the story is written, he sees it through the camera: the angle, the rhythm, and the shot that stays in your head after the screen goes dark.</span></p>
+</div>
+
+<div style="position:relative;aspect-ratio:16/9;margin-top:clamp(36px,5vw,64px);background:#14110e;border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px rgba(241,232,214,.16),0 40px 90px rgba(0,0,0,.7)">
+<div data-picture-slot style="position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:clamp(26px,4vw,48px);color:#b9ad9a;font-size:15px;background:radial-gradient(ellipse at 50% 40%,#2a221b,#0f0c09)"><span class="ar">صورة غلاف الشوريل</span><span class="en">Showreel cover image</span></div>
+<div dir="ltr" style="position:absolute;inset:0;pointer-events:none;color:#f1e8d6;font-family:'Space Mono',monospace;font-weight:700;font-size:clamp(10px,1.2vw,14px);letter-spacing:.08em">
+<div style="position:absolute;top:0;bottom:0;left:33.33%;width:1px;background:rgba(241,232,214,.16)"></div>
+<div style="position:absolute;top:0;bottom:0;left:66.66%;width:1px;background:rgba(241,232,214,.16)"></div>
+<div style="position:absolute;left:0;right:0;top:33.33%;height:1px;background:rgba(241,232,214,.16)"></div>
+<div style="position:absolute;left:0;right:0;top:66.66%;height:1px;background:rgba(241,232,214,.16)"></div>
+<div style="position:absolute;top:14px;left:14px;width:30px;height:30px;border-top:3px solid #f1e8d6;border-left:3px solid #f1e8d6"></div>
+<div style="position:absolute;top:14px;right:14px;width:30px;height:30px;border-top:3px solid #f1e8d6;border-right:3px solid #f1e8d6"></div>
+<div style="position:absolute;bottom:14px;left:14px;width:30px;height:30px;border-bottom:3px solid #f1e8d6;border-left:3px solid #f1e8d6"></div>
+<div style="position:absolute;bottom:14px;right:14px;width:30px;height:30px;border-bottom:3px solid #f1e8d6;border-right:3px solid #f1e8d6"></div>
+<div style="position:absolute;top:clamp(22px,3.4vw,40px);left:clamp(22px,3.4vw,44px);display:flex;align-items:center;gap:8px"><span class="rec" style="color:#ff4b3e;font-size:1.4em">●</span>REC</div>
+<div style="position:absolute;top:clamp(22px,3.4vw,40px);right:clamp(22px,3.4vw,44px)">A-CAM · 16:9</div>
+<div style="position:absolute;bottom:clamp(22px,3.4vw,40px);left:clamp(22px,3.4vw,44px)">TC 00:01:24:12</div>
+<div style="position:absolute;bottom:clamp(22px,3.4vw,40px);right:clamp(22px,3.4vw,44px)">ISO 800 · F2.8 · 1/48</div>
+<div style="position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;opacity:.55"><div style="position:absolute;left:21px;top:0;width:2px;height:44px;background:#f1e8d6"></div><div style="position:absolute;top:21px;left:0;height:2px;width:44px;background:#f1e8d6"></div></div>
+<a href="https://drive.google.com/file/d/1j2TfwyePXQizG7iWOoV7KOZvaDH-5IMG/view?usp=drive_link" target="_blank" rel="noopener" data-ak="k5" aria-label="Watch the showreel" style="pointer-events:auto;position:absolute;left:50%;top:50%;margin:-48px 0 0 -48px;width:96px;height:96px;border-radius:50%;background:#ff4b3e;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 0 0 10px rgba(255,75,62,.25)"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M9 4l22 13L9 30z" fill="#0d0b0a"/></svg></a>
+</div>
+</div>
+<p class="m" style="margin-top:14px;text-align:end"><a href="https://drive.google.com/drive/folders/1DxA_PNjvvxAEsMipF1E-etXNu873ekTd?usp=drive_link" target="_blank" rel="noopener" style="color:#ffd23f;font-size:14px"><span class="ar">مشاهد من الأعمال السابقة ↗</span><span class="en">Scenes from previous work ↗</span></a></p>
+
+<div style="margin-top:56px;background:#1a1511;padding:6px 0;border-radius:6px">
+<div class="pf"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;padding:6px 18px">
+<figure><div data-picture-slot style="aspect-ratio:16/10;background:#2a221b;display:flex;align-items:center;justify-content:center;color:#b9ad9a;font-size:14px"><span class="ar">لقطة من عمل</span><span class="en">Still from a project</span></div><figcaption style="padding-top:10px"><span class="m" style="color:#ff4b3e"><span class="ar">٠١</span><span class="en">01</span></span> <span style="font-weight:700"><span class="ar">[اسم العمل]</span><span class="en">[Project title]</span></span><br><span style="font-size:14px;color:#b9ad9a"><span class="ar">[مسلسل / إعلان / فيلم قصير] · [السنة]</span><span class="en">[Series / ad / short film] · [year]</span></span></figcaption></figure>
+<figure><div data-picture-slot style="aspect-ratio:16/10;background:#2a221b;display:flex;align-items:center;justify-content:center;color:#b9ad9a;font-size:14px"><span class="ar">لقطة من عمل</span><span class="en">Still from a project</span></div><figcaption style="padding-top:10px"><span class="m" style="color:#ff4b3e"><span class="ar">٠٢</span><span class="en">02</span></span> <span style="font-weight:700"><span class="ar">[اسم العمل]</span><span class="en">[Project title]</span></span><br><span style="font-size:14px;color:#b9ad9a"><span class="ar">[مسلسل / إعلان / فيلم قصير] · [السنة]</span><span class="en">[Series / ad / short film] · [year]</span></span></figcaption></figure>
+<figure><div data-picture-slot style="aspect-ratio:16/10;background:#2a221b;display:flex;align-items:center;justify-content:center;color:#b9ad9a;font-size:14px"><span class="ar">لقطة من عمل</span><span class="en">Still from a project</span></div><figcaption style="padding-top:10px"><span class="m" style="color:#ff4b3e"><span class="ar">٠٣</span><span class="en">03</span></span> <span style="font-weight:700"><span class="ar">[اسم العمل]</span><span class="en">[Project title]</span></span><br><span style="font-size:14px;color:#b9ad9a"><span class="ar">[مسلسل / إعلان / فيلم قصير] · [السنة]</span><span class="en">[Series / ad / short film] · [year]</span></span></figcaption></figure>
+</div>
+<div class="pf"></div>
+</div>
+</div>
+</section>
+
+<!-- 03 ACTOR -->
+<section id="actor" style="background:#1b0509">
+<div aria-hidden="true" style="height:clamp(70px,10vw,130px);background:repeating-linear-gradient(90deg,#3d0912 0,#6b1323 28px,#8f1c31 40px,#6b1323 52px,#3d0912 80px);border-bottom:5px solid #f2b632;box-shadow:0 24px 40px rgba(0,0,0,.5)"></div>
+<div class="stg" id="stage" style="overflow:hidden;padding-bottom:clamp(72px,9vw,128px)">
+<div aria-hidden="true" style="position:absolute;top:0;left:50%;width:min(900px,100%);height:100%;transform:translateX(-50%);background:linear-gradient(to bottom,rgba(255,226,150,.2),transparent 75%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);pointer-events:none"></div>
+<div class="dim" aria-hidden="true"></div>
+<div class="w" style="position:relative;padding-top:clamp(48px,6vw,80px)">
+
+<p class="m rv" style="color:#f2b632;position:relative"><span dir="ltr">03 / ACTOR</span><span class="ar"> — الممثل</span></p>
+<div style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:end;margin-top:10px">
+<h2 class="d rv" style="font-size:clamp(64px,9.5vw,140px)"><span class="ar">يمثّل </span><span class="en">Acts </span><span style="color:#f2b632"><span class="ar">الحكاية.</span><span class="en">the story.</span></span></h2>
+<p class="rv" style="max-width:28em;font-size:clamp(18px,1.7vw,21px);line-height:1.9;color:#e4d6c4"><span class="ar">وبعدين بيدخل قدّام الكاميرا. مش بيشرح الشخصية… بيعيشها.</span><span class="en">Then he steps in front of the camera. He doesn't explain the character… he lives it.</span></p>
+</div>
+<p class="m" style="position:relative;margin-top:18px;color:#f2b632"><span class="ar">↖ حرّك الماوس — ضوّي على الأدوار</span><span class="en">↖ Move the mouse — light up the roles</span></p>
+
+<div style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px;margin-top:40px;align-items:start">
+<figure class="pc"><div data-picture-slot style="aspect-ratio:3/4;background:#3a2a24;display:flex;align-items:center;justify-content:center;color:#d8cdb9;font-size:14px"><span class="ar">صورة / لقطة دور</span><span class="en">Photo / role still</span></div><figcaption style="padding:12px 4px 0"><div class="d" style="font-size:26px"><span class="ar">في لحظة</span><span class="en">Fi Lahza</span></div><div style="font-size:14px;color:#5b5143"><span class="ar">[اسم الدور] · فيلم قصير · 2026</span><span class="en">[Role name] · Short film · 2026</span></div></figcaption></figure>
+<figure class="pc"><div data-picture-slot style="aspect-ratio:3/4;background:#3a2a24;display:flex;align-items:center;justify-content:center;color:#d8cdb9;font-size:14px"><span class="ar">صورة / لقطة دور</span><span class="en">Photo / role still</span></div><figcaption style="padding:12px 4px 0"><div class="d" style="font-size:26px"><span class="ar">في يوم وليلة</span><span class="en">Fi Yom wa Leila</span></div><div style="font-size:14px;color:#5b5143"><span class="ar">[اسم الدور] · مسلسل · 2021</span><span class="en">[Role name] · Series · 2021</span></div></figcaption></figure>
+<figure class="pc"><div data-picture-slot style="aspect-ratio:3/4;background:#3a2a24;display:flex;align-items:center;justify-content:center;color:#d8cdb9;font-size:14px"><span class="ar">صورة / لقطة دور</span><span class="en">Photo / role still</span></div><figcaption style="padding:12px 4px 0"><div class="d" style="font-size:26px"><span class="ar">زي القمر</span><span class="en">Zay El Amar</span></div><div style="font-size:14px;color:#5b5143"><span class="ar">[اسم الدور] · مسلسل · 2021</span><span class="en">[Role name] · Series · 2021</span></div></figcaption></figure>
+<figure class="pc"><div data-picture-slot style="aspect-ratio:3/4;background:#3a2a24;display:flex;align-items:center;justify-content:center;color:#d8cdb9;font-size:14px"><span class="ar">صورة / لقطة دور</span><span class="en">Photo / role still</span></div><figcaption style="padding:12px 4px 0"><div class="d" style="font-size:26px"><span class="ar">فرصة تانية</span><span class="en">Forsa Tanya</span></div><div style="font-size:14px;color:#5b5143"><span class="ar">[اسم الدور] · مسلسل · 2020</span><span class="en">[Role name] · Series · 2020</span></div></figcaption></figure>
+</div>
+
+<div style="position:relative;margin-top:64px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px">
+<h3 class="d" style="font-size:clamp(34px,4vw,52px);color:#f2b632"><span class="ar">كل الأعمال</span><span class="en">All credits</span></h3>
+<p style="display:flex;align-items:baseline;gap:12px;font-size:18px;font-weight:700"><span class="d" style="font-size:64px;line-height:1;color:#ffd23f">50</span><span><span class="ar">عرض مسرحي</span><span class="en">stage shows</span></span></p>
+</div>
+<ul style="list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 56px;margin-top:14px;border-top:3px solid #f2b632" data-ak="k7" aria-label="All credits">
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#ffd23f"><span class="ar">قيد التنفيذ</span><span class="en">In production</span></span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">محمود الطيار</span><span class="en">Mahmoud El Tayyar</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2026</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">في لحظة</span><span class="en">Fi Lahza</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">فيلم قصير</span><span class="en">Short film</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2021</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">في يوم وليلة</span><span class="en">Fi Yom wa Leila</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2021</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">زي القمر (حكاية اللي خلف ماممتش)</span><span class="en">Zay El Amar (Hekayet Elly Khalaf Mamatsh)</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2020</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">فرصة تانية</span><span class="en">Forsa Tanya</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2018</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">أيوب</span><span class="en">Ayoub</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2016</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">7 أرواح</span><span class="en">7 Arwah</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">مسلسل</span><span class="en">Series</span></span></li>
+<li style="display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid rgba(241,232,214,.18)"><span class="m" style="min-width:92px;color:#f2b632">2013</span><span style="flex:1;font-size:18px;font-weight:700"><span class="ar">احنا بناخد على قفانا يا اخوانا</span><span class="en">Ehna Benakhod Ala Qafana Ya Ekhwana</span></span><span style="font-size:14px;color:#b9ad9a"><span class="ar">فيلم قصير</span><span class="en">Short film</span></span></li>
+</ul>
+</div>
+
+<div style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;margin-top:64px;border-block:1px solid rgba(242,182,50,.5)">
+<div style="padding:18px 20px;border-inline-end:1px solid rgba(242,182,50,.25)"><div class="m" style="color:#f2b632"><span class="ar">الطول · HEIGHT</span><span class="en">HEIGHT</span></div><div style="font-size:20px;font-weight:700;margin-top:6px"><span class="ar">185 سم</span><span class="en">185 cm</span></div></div>
+<div style="padding:18px 20px;border-inline-end:1px solid rgba(242,182,50,.25)"><div class="m" style="color:#f2b632"><span class="ar">السن · AGE</span><span class="en">AGE</span></div><div style="font-size:20px;font-weight:700;margin-top:6px"><span class="ar">32 سنة</span><span class="en">32 years</span></div></div>
+<div style="padding:18px 20px;border-inline-end:1px solid rgba(242,182,50,.25)"><div class="m" style="color:#f2b632"><span class="ar">اللهجات واللغات</span><span class="en">DIALECTS &amp; LANGUAGES</span></div><div style="font-size:20px;font-weight:700;margin-top:6px">[ — ]</div></div>
+<div style="padding:18px 20px"><div class="m" style="color:#f2b632"><span class="ar">مهارات · SKILLS</span><span class="en">SKILLS</span></div><div style="font-size:20px;font-weight:700;margin-top:6px">[ — ]</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 04 MARKETING -->
+<section id="marketing" class="lt" style="background:#ffd23f;color:#0d0b0a;padding-block:clamp(72px,9vw,128px)">
+<div class="w">
+<p class="m rv"><span dir="ltr">04 / IDEAS</span><span class="ar"> — صاحب الفكرة</span></p>
+<h2 class="d rv" style="font-size:clamp(64px,11vw,170px);margin-top:10px;text-shadow:6px 6px 0 #fff7d6"><span class="ar">بيجيب </span><span class="en">Brings </span><span style="color:#d92b25"><span class="ar">الفكرة.</span><span class="en">the idea.</span></span></h2>
+<p class="rv" style="margin-top:20px;max-width:32em;font-size:clamp(18px,1.7vw,21px);line-height:1.9;font-weight:500"><span class="ar">وفي نفس الوقت بيفكر زي صاحب البراند: إيه الفكرة اللي تتحكي في ثانيتين؟ وإزاي نصوّرها؟ من البريف لحد الكادر.</span><span class="en">At the same time he thinks like the brand owner: what idea can be told in two seconds, and how do we shoot it? From the brief to the frame.</span></p>
+<p class="m rv" style="display:inline-block;margin-top:18px;background:#0d0b0a;color:#ffd23f;padding:8px 16px;font-size:13px"><span class="ar">مدير إنتاج في وكالة تسويق</span><span class="en">Production manager at a marketing agency</span></p>
+
+<ol style="list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px;margin:44px 0 0;padding:0" data-ak="k6" aria-label="Stages of the idea">
+<li style="background:#fff7d6;border:3px solid #0d0b0a;box-shadow:7px 7px 0 #0d0b0a;padding:18px 20px"><div class="m">STEP 1</div><div class="d" style="font-size:34px"><span class="ar">بريف</span><span class="en">Brief</span></div><div style="font-size:16px;line-height:1.7;margin-top:2px"><span class="ar">يفهم البراند والناس اللي بتكلمهم.</span><span class="en">Understands the brand and the people it talks to.</span></div></li>
+<li style="background:#fff7d6;border:3px solid #0d0b0a;box-shadow:7px 7px 0 #0d0b0a;padding:18px 20px"><div class="m">STEP 2</div><div class="d" style="font-size:34px"><span class="ar">الفكرة</span><span class="en">The idea</span></div><div style="font-size:16px;line-height:1.7;margin-top:2px"><span class="ar">جملة واحدة تفضل في الدماغ.</span><span class="en">One line that sticks in your head.</span></div></li>
+<li style="background:#fff7d6;border:3px solid #0d0b0a;box-shadow:7px 7px 0 #0d0b0a;padding:18px 20px"><div class="m">STEP 3</div><div class="d" style="font-size:34px"><span class="ar">ستوري بورد</span><span class="en">Storyboard</span></div><div style="font-size:16px;line-height:1.7;margin-top:2px"><span class="ar">اللقطة قبل ما تتصوّر.</span><span class="en">The shot before it's shot.</span></div></li>
+<li style="background:#0d0b0a;color:#ffd23f;border:3px solid #0d0b0a;box-shadow:7px 7px 0 #d92b25;padding:18px 20px"><div class="m">STEP 4</div><div class="d" style="font-size:34px"><span class="ar">التصوير</span><span class="en">The shoot</span></div><div style="font-size:16px;line-height:1.7;margin-top:2px"><span class="ar">الزاوية والإضاءة والمكان.</span><span class="en">Angle, lighting and location.</span></div></li>
+</ol>
+
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-top:64px;margin-bottom:20px">
+<h3 class="d" style="font-size:clamp(34px,4vw,52px)"><span class="ar">ستوري بورد من الفكرة</span><span class="en">A storyboard from the idea</span></h3>
+<p class="m"><span class="ar">↻ مرّر على اللقطة أو اضغط عليها — تقلب وتظهر ملاحظة التصوير</span><span class="en">↻ Hover or tap a shot — it flips to show the shooting note</span></p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:26px">
+
+<button type="button" class="fl" data-ak="k8" aria-label="Shot 1 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 130H320"/><circle cx="240" cy="62" r="26" fill="#ffd23f"/><path d="M40 130V80h40v50M90 130V50h46v80M146 130V96h30v34"/><path d="M200 146h110"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block"><span class="ar">SHOT 01 · [نوع اللقطة]</span><span class="en">SHOT 01 · [shot type]</span></span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 01</span><span class="en">SHOOTING NOTE · SHOT 01</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الزاوية · الإضاءة · المكان · الحركة]</span><span class="en">[angle · lighting · location · movement]</span></span></span>
+</span></button>
+
+<button type="button" class="fl" data-ak="k9" aria-label="Shot 2 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 85C90 25 230 25 280 85C230 145 90 145 40 85Z"/><circle cx="160" cy="85" r="34" fill="#ffd23f"/><circle cx="160" cy="85" r="13" fill="#0d0b0a"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block"><span class="ar">SHOT 02 · [نوع اللقطة]</span><span class="en">SHOT 02 · [shot type]</span></span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 02</span><span class="en">SHOOTING NOTE · SHOT 02</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الزاوية · الإضاءة · المكان · الحركة]</span><span class="en">[angle · lighting · location · movement]</span></span></span>
+</span></button>
+
+<button type="button" class="fl" data-ak="k10" aria-label="Shot 3 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="132" y="42" width="56" height="94" rx="10"/><rect x="146" y="22" width="28" height="22" rx="4" fill="#ffd23f"/><ellipse cx="160" cy="146" rx="66" ry="9"/><path d="M62 54l24 14M258 54l-24 14M50 100h28M270 100h-28"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block"><span class="ar">SHOT 03 · [نوع اللقطة]</span><span class="en">SHOT 03 · [shot type]</span></span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 03</span><span class="en">SHOOTING NOTE · SHOT 03</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الزاوية · الإضاءة · المكان · الحركة]</span><span class="en">[angle · lighting · location · movement]</span></span></span>
+</span></button>
+
+<button type="button" class="fl" data-ak="k11" aria-label="Shot 4 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="66" r="20"/><path d="M62 150c0-38 18-56 38-56s38 18 38 56"/><circle cx="220" cy="74" r="20" fill="#ffd23f"/><path d="M182 154c0-38 18-56 38-56s38 18 38 56"/><path d="M140 20h64v28h-44l-14 12z"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block"><span class="ar">SHOT 04 · [نوع اللقطة]</span><span class="en">SHOT 04 · [shot type]</span></span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 04</span><span class="en">SHOOTING NOTE · SHOT 04</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الزاوية · الإضاءة · المكان · الحركة]</span><span class="en">[angle · lighting · location · movement]</span></span></span>
+</span></button>
+
+<button type="button" class="fl" data-ak="k12" aria-label="Shot 5 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="115" y="12" width="90" height="146" rx="14"/><path d="M150 70l26 15-26 15z" fill="#ffd23f"/><path d="M137 138h46"/><path d="M60 40l-18-10M60 85H36M60 130l-18 10M260 40l18-10M260 85h24M260 130l18 10"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block"><span class="ar">SHOT 05 · [نوع اللقطة]</span><span class="en">SHOT 05 · [shot type]</span></span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 05</span><span class="en">SHOOTING NOTE · SHOT 05</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الزاوية · الإضاءة · المكان · الحركة]</span><span class="en">[angle · lighting · location · movement]</span></span></span>
+</span></button>
+
+<button type="button" class="fl" data-ak="k13" aria-label="Shot 6 — flip to read the shooting note"><span class="fi">
+<span class="ff" style="background:#fffaf0"><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0 0 38px 0;width:100%;height:calc(100% - 38px)" aria-hidden="true"><g fill="none" stroke="#0d0b0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="22" width="240" height="116" rx="6"/><path d="M104 100h112M124 120h72"/><path d="M160 36l6 13 14 2-10 9 3 14-13-7-13 7 3-14-10-9 14-2z" fill="#ffd23f"/></g></svg><span class="m" style="position:absolute;inset-inline:0;bottom:0;padding:11px 14px;background:#0d0b0a;color:#ffd23f;font-size:11px;display:block">SHOT 06 · END CARD</span></span>
+<span class="fb" style="background:#0d0b0a;color:#f1e8d6;padding:20px"><span class="m" style="display:block;color:#ffd23f"><span class="ar">ملاحظة التصوير · لقطة 06</span><span class="en">SHOOTING NOTE · SHOT 06</span></span><span style="display:block;margin-top:10px;font-size:19px;line-height:1.7"><span class="ar">[الشعار · الجملة الأخيرة · الموسيقى]</span><span class="en">[logo · last line · music]</span></span></span>
+</span></button>
+
+</div>
+
+<div style="margin-top:64px">
+<h3 class="d" style="font-size:clamp(34px,4vw,52px);margin-bottom:20px"><span class="ar">عملاء اشتغل معاهم</span><span class="en">Clients he's worked with</span></h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px">
+<a class="cl" href="https://www.instagram.com/drlanamohie/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word"><span class="ar">د. لنا محي</span><span class="en">Dr. Lana Mohie</span></span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">أخصائي علاقات زوجية وعاطفية</span><span class="en">Marriage &amp; relationship specialist</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.facebook.com/mzlegal.ca" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word">MZ Immigration &amp; Legal</span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">محامي معتمد في كندا — إجراءات السفر والهجرة</span><span class="en">Licensed lawyer in Canada — travel &amp; immigration procedures</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">FACEBOOK ↗</span></a>
+<a class="cl" href="https://www.instagram.com/filfabrique/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word">Filfabrique</span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">ملابس نسائية هاند ميد</span><span class="en">Handmade women's wear</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/shab3aa/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word"><span class="ar">شبعة</span><span class="en">Shab3a</span></span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">مطعم</span><span class="en">Restaurant</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/hekayetcompound/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word"><span class="ar">حكاية كومباند</span><span class="en">Hekayet Compound</span></span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">شركة استشارات عقارية</span><span class="en">Real estate consultancy</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/petcarevet_pcv/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word">Petcarevet</span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">دكتور بيطري</span><span class="en">Veterinarian</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/drenjyabdalmalak/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word"><span class="ar">د. إنجي عبدالملاك</span><span class="en">Dr. Engy Abdel Malak</span></span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">دكتور عيون</span><span class="en">Eye doctor</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/dentevo.clinic/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word">Dentevo Clinic</span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">دكتور أسنان</span><span class="en">Dentist</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/almohamynet/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word"><span class="ar">المحامي</span><span class="en">Al Mohamy</span></span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">مكتب محاماة</span><span class="en">Law office</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+<a class="cl" href="https://www.instagram.com/zahyaclinic/" target="_blank" rel="noopener" style="display:block;background:#fff7d6;border:3px solid #0d0b0a;box-shadow:5px 5px 0 #0d0b0a;padding:14px 18px;text-decoration:none"><span class="d" style="display:block;font-size:26px;word-break:break-word">Zahya Clinic</span><span style="display:block;font-size:15px;line-height:1.6;margin-top:2px"><span class="ar">عيادة تجميل</span><span class="en">Cosmetic clinic</span></span><span class="m" style="display:block;margin-top:8px;font-size:11px">INSTAGRAM ↗</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT / CREDITS -->
+<section id="contact" style="background:#0d0b0a;padding-block:clamp(72px,9vw,128px)">
+<div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,80px);align-items:center">
+
+<div>
+<p class="m" style="color:#ff4b3e"><span dir="ltr">THE END?</span><span class="ar"> — لسه</span></p>
+<h2 class="d" style="font-size:clamp(56px,8vw,120px);margin-top:10px"><span class="ar">المشهد الجاي </span><span class="en">Your next scene </span><span style="color:#ffd23f"><span class="ar">ممكن يكون معاك.</span><span class="en">could be with him.</span></span></h2>
+<p style="margin-top:20px;max-width:26em;font-size:clamp(18px,1.7vw,21px);line-height:1.9;color:#d8cdb9"><span class="ar">عندك مسلسل، إعلان، أو فكرة لسه ما اتكتبتش؟ ابعتله، وهو يتصرف في الباقي.</span><span class="en">Got a series, an ad, or an idea that hasn't been written yet? Send it his way and he'll take care of the rest.</span></p>
+<div style="display:grid;gap:12px;margin-top:32px;max-width:460px">
+<a class="ct" href="mailto:shadygamalhashim@gmail.com"><span class="m" style="width:78px;font-size:11px">EMAIL</span><span style="overflow-wrap:anywhere">shadygamalhashim@gmail.com</span></a>
+<a class="ct" href="tel:+201022424904"><span class="m" style="width:78px;font-size:11px">PHONE</span><span style="overflow-wrap:anywhere">01022424904</span></a>
+<a class="ct" href="tel:+201020057874"><span class="m" style="width:78px;font-size:11px">PHONE</span><span style="overflow-wrap:anywhere">01020057874</span></a>
+<a class="ct" href="https://www.instagram.com/shadygamalhashim/" target="_blank" rel="noopener"><span class="m" style="width:78px;font-size:11px">INSTA</span><span style="overflow-wrap:anywhere">@shadygamalhashim</span></a>
+<a class="ct" href="https://www.facebook.com/ShadyGamalHashim" target="_blank" rel="noopener"><span class="m" style="width:78px;font-size:11px">FACEBOOK</span><span style="overflow-wrap:anywhere">Shady Gamal Hashim</span></a>
+</div>
+</div>
+
+<div aria-hidden="true" style="border:2px solid rgba(241,232,214,.25);background:#000;padding:0 24px">
+<div class="cr"><div style="text-align:center;padding-block:40px">
+<div class="m" style="color:#b9ad9a"><span class="ar">كتابة</span><span class="en">Written by</span></div><div class="d" style="font-size:40px;margin-bottom:26px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div>
+<div class="m" style="color:#b9ad9a"><span class="ar">إخراج</span><span class="en">Directed by</span></div><div class="d" style="font-size:40px;margin-bottom:26px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div>
+<div class="m" style="color:#b9ad9a"><span class="ar">بطولة</span><span class="en">Starring</span></div><div class="d" style="font-size:40px;margin-bottom:26px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div>
+<div class="m" style="color:#b9ad9a"><span class="ar">أفكار وإعلانات</span><span class="en">Ideas &amp; ads by</span></div><div class="d" style="font-size:40px;margin-bottom:26px"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div>
+<div class="m" style="color:#b9ad9a"><span class="ar">وكل حاجة تانية</span><span class="en">And everything else</span></div><div class="d" style="font-size:40px;margin-bottom:26px;color:#ffd23f"><span class="ar">شادي جمال هاشم</span><span class="en">Shady Gamal Hashim</span></div>
+<div class="m" style="color:#b9ad9a"><span class="ar">عدد أفراد الطاقم</span><span class="en">Crew size</span></div><div class="d" style="font-size:72px;color:#ff4b3e"><span class="ar">١</span><span class="en">1</span></div>
+</div></div>
+</div>
+
+</div>
+<div class="w" style="margin-top:clamp(56px,7vw,96px)"><p class="m" style="border-top:1px solid rgba(241,232,214,.2);padding-top:20px;color:#b9ad9a"><span class="ar">© شادي جمال هاشم — كل الحقوق محفوظة للحكاية</span><span class="en">© Shady Gamal Hashim — all rights reserved for the story</span></p></div>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var AR=["التنقل", "يكتب. يخرج. يمثّل. يسوّق.", "ورقة التصوير", "أعمال الكتابة", "صفحة سيناريو", "شاهد الشوريل", "مراحل الفكرة", "كل الأعمال", "لقطة ١ — اقلب لقراءة ملاحظة التصوير", "لقطة ٢ — اقلب لقراءة ملاحظة التصوير", "لقطة ٣ — اقلب لقراءة ملاحظة التصوير", "لقطة ٤ — اقلب لقراءة ملاحظة التصوير", "لقطة ٥ — اقلب لقراءة ملاحظة التصوير", "لقطة ٦ — اقلب لقراءة ملاحظة التصوير"], EN=["Navigation", "Writes. Directs. Acts. Sells.", "Call sheet", "Writing credits", "Screenplay page", "Watch the showreel", "Stages of the idea", "All credits", "Shot 1 — flip to read the shooting note", "Shot 2 — flip to read the shooting note", "Shot 3 — flip to read the shooting note", "Shot 4 — flip to read the shooting note", "Shot 5 — flip to read the shooting note", "Shot 6 — flip to read the shooting note"];
+  var root=document.getElementById('top'), btn=document.getElementById('langBtn');
+  function apply(lang){
+    var en = lang==='en', L = en?EN:AR;
+    root.className='dcp '+(en?'is-en':'is-ar');
+    root.setAttribute('dir', en?'ltr':'rtl'); root.setAttribute('lang', lang);
+    document.documentElement.setAttribute('lang', lang); document.documentElement.setAttribute('dir', en?'ltr':'rtl');
+    document.querySelectorAll('[data-ak]').forEach(function(el){ el.setAttribute('aria-label', L[+el.getAttribute('data-ak').slice(1)]); });
+    btn.setAttribute('aria-label', en?'التبديل إلى العربية':'Switch to English');
+    document.title = en ? 'Shady Gamal Hashim — Portfolio' : 'شادي جمال هاشم — بورتفوليو';
+  }
+  btn.addEventListener('click', function(){ apply(root.classList.contains('is-en')?'ar':'en'); });
+  var stg=document.getElementById('stage');
+  if(stg){
+    stg.addEventListener('mousemove', function(e){ var r=stg.getBoundingClientRect();
+      stg.style.setProperty('--mx',(e.clientX-r.left)+'px'); stg.style.setProperty('--my',(e.clientY-r.top)+'px'); stg.style.setProperty('--dim','.78'); });
+    stg.addEventListener('mouseleave', function(){ ['--mx','--my','--dim'].forEach(function(p){ stg.style.removeProperty(p); }); });
+  }
+  document.title='Shady Gamal Hashim — Portfolio';
+  if(location.hash==='#ar') apply('ar');
+})();
+</script>
+</body>
+</html>
